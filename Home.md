@@ -1,4 +1,4 @@
-# Bienvenido al Wiki de nuestro proyecto !Corre Alexa, corre!
+# Bienvenido al Wiki de nuestro proyecto !Sácame de aquí!
 
 Aquí encontrarás todo lo que debes saber acerca de cómo desarrollamos nuestro proyecto, desde nuestros recursos de aprendizaje, hasta nuestras librerías utilizadas.
 
